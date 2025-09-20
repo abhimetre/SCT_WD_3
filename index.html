@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game | Play Online</title>
+    <meta name="description" content="Play classic Tic-Tac-Toe online! Challenge friends or test your skills against our smart AI. Beautiful, responsive game with score tracking.">
+    <link rel="stylesheet" href="tic-tac-toe.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <!-- Header -->
+            <div class="header">
+                <h1 class="title">Tic-Tac-Toe</h1>
+                <div class="mode-selector">
+                    <button id="pvpMode" class="mode-btn active">Player vs Player</button>
+                    <button id="computerMode" class="mode-btn">vs Computer</button>
+                </div>
+            </div>
+
+            <!-- Game Status -->
+            <div class="game-card">
+                <div class="status-bar">
+                    <div class="status-badge" id="gameStatus">Player X's Turn</div>
+                    <button id="resetGame" class="reset-btn">New Game</button>
+                </div>
+
+                <!-- Game Board -->
+                <div class="game-board" id="gameBoard">
+                    <div class="game-cell" data-index="0"></div>
+                    <div class="game-cell" data-index="1"></div>
+                    <div class="game-cell" data-index="2"></div>
+                    <div class="game-cell" data-index="3"></div>
+                    <div class="game-cell" data-index="4"></div>
+                    <div class="game-cell" data-index="5"></div>
+                    <div class="game-cell" data-index="6"></div>
+                    <div class="game-cell" data-index="7"></div>
+                    <div class="game-cell" data-index="8"></div>
+                </div>
+            </div>
+
+            <!-- Score Card -->
+            <div class="game-card">
+                <div class="score-header">
+                    <h3>Score</h3>
+                    <button id="resetScore" class="reset-score-btn">Reset</button>
+                </div>
+                <div class="score-grid">
+                    <div class="score-item">
+                        <div class="score-value x-score" id="scoreX">0</div>
+                        <div class="score-label">Player X</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-value draws-score" id="scoreDraws">0</div>
+                        <div class="score-label">Draws</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-value o-score" id="scoreO">0</div>
+                        <div class="score-label" id="playerOLabel">Player O</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <div class="toast-title" id="toastTitle"></div>
+            <div class="toast-description" id="toastDescription"></div>
+        </div>
+    </div>
+
+    <script src="tic-tac-toe.js"></script>
+</body>
+</html>
